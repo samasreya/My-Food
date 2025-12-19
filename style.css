@@ -1,0 +1,38 @@
+.container{
+  
+    padding: 90px;
+}
+.child1{
+    display: inline-block;
+
+    width: 300px;
+    height: 600px;
+
+}
+.child2{
+    display: inline-block;
+    
+    width: 300px;
+    height: 600px;
+
+}
+.child3{
+    display: inline-block;
+    
+    width: 300px;
+    height: 600px;
+
+}
+.child4{
+    display: inline-block;
+   
+    width: 300px;
+    height: 600px;
+
+}
+img{
+    width: 100%;
+}
+
+
+
